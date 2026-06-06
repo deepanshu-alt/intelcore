@@ -12,8 +12,8 @@ export const COMPANY_NAME = "Intellcore Technologies";
 export const CONTACT_EMAIL = "intellcoretechnologies@gmail.com";
 export const PRIVACY_EMAIL = "privacy@cortexsolutions.co";
 export const LEGAL_EMAIL = "legal@cortexsolutions.co";
-export const PHONE_DISPLAY = "9310163211";
-export const PHONE_E164 = "919310163211";
+export const PHONE_DISPLAY = "9XXXXXXXXX";
+export const PHONE_E164 = "9XXXXXXXXX";
 export const WHATSAPP_URL = `https://wa.me/${PHONE_E164}?text=${encodeURIComponent(
   "Hi Intellcore Technologies, I want to discuss a premium website, AI agent, or growth project.",
 )}`;
