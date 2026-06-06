@@ -1034,10 +1034,7 @@ function FinalCtaSection() {
                 Book Free Consultation
                 <PhoneCall className="h-4 w-4" />
               </a>
-              <a
-                href="tel:+919310163211"
-                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-7 py-4 text-sm font-semibold text-white transition hover:border-cyan-300/40 hover:bg-cyan-300/10"
-              >
+
                 Speak With Our Team
                 <ArrowUpRight className="h-4 w-4" />
               </a>
@@ -1081,9 +1078,7 @@ function Footer() {
                 <a className="block transition hover:text-white" href="mailto:intellcoretechnologies@gmail.com">
                   intellcoretechnologies@gmail.com
                 </a>
-                <a className="block transition hover:text-white" href="tel:+919310163211">
-                  +91 98765 43210
-                </a>
+               
                 <p>18th Floor, One BKC, Bandra Kurla Complex, Mumbai 400051</p>
               </div>
             </div>
